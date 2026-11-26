@@ -1,0 +1,6 @@
+{
+  "name": "Dlicom World – Super Adventure",
+  "description": "A 3D side-scrolling platformer adventure starring the DlicomApp mascot across 10 unique worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
